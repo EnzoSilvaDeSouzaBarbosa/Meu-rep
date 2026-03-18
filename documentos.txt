@@ -1,0 +1,31 @@
+# Meu-rep
+## Enzo
+# guia do git hub
+## 1° passo
+# criar conta git hub
+## 2° passo
+# crie um repositorio com README ligado
+## 3° passo
+# vá para o explorador de arquivos
+## 4° passo 
+# crie uma pasta dentro de outra pasta nomeando ela de maneira que torne facil a identificação
+## 5° passo
+# use o botão direito do mouse e abra o terminal
+## 6° passo 
+# dentro do repositório no git hub use o botão aul escrito código e copie o link que há nele
+## 7° passo
+# dentro do terminal digite o código "git lone e cole junto a ele o link copiado do git hub
+## 8° passo 
+# use o camando "dir"
+## 9° passo
+# utilize o código "cd" e junto a ele o nome do seu repositório
+## 10° 
+# use o comando "code ." e abra o VScode
+## 11° passso
+# abra o terminal novamente e utilize o comando "git add ."
+## 12° passo 
+# autentique o git
+## 13° passo
+# no terminal novamente use o comando "git commit -m" e junto a ele "adicionei meu nome"
+## 14° passo
+# 
